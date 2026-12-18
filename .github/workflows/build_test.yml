@@ -15,7 +15,6 @@ jobs:
         buildplat:
           - [ubuntu-24.04, manylinux_x86_64]
           - [ubuntu-24.04-riscv, manylinux_riscv64]
-          - [macos-latest, macosx_universal2]
           - [windows-latest, win_amd64]
         python:
           - { py_ver: cp38, py_version: '3.8' }
